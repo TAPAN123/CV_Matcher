@@ -1,0 +1,8 @@
+“We need a candidate with experience in Python and data visualization. Should be good at machine learning
+and have background in statistics.”
+
+“Looking for a project manager with knowledge of Agile methodology and tools like Jira.
+Minimum 5 years of experience.”
+
+“Candidate should be proficient in CAN and embedded systems.
+Preferably with a Bachelor of Engineering in Electronics.”
